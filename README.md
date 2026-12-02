@@ -5,7 +5,6 @@
 <h1 align="center">🐉 champion3k / experienced coder ❄️</h1>
 
 <div align="center">
-  <img src="https://i.imgur.com/lGM5GUZ.gif" alt="Лелуш GIF" width="600">
 </div>
 
 <p align="center">
