@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Falling snow">
+  <defs>
+    <radialGradient id="snowGrad" cx="35%" cy="30%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#dcebff"/>
+      <stop offset="1" stop-color="#8fb8ff"/>
+    </radialGradient>
+    <linearGradient id="driftGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9dc0f5" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#9dc0f5" stop-opacity=".08"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .snow { animation-name: fall; animation-timing-function: linear; animation-iteration-count: infinite; }
+    @keyframes fall {
+      0% { transform: translate(0, -30px); }
+      50% { transform: translate(10px, 70px); }
+      100% { transform: translate(-4px, 160px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .snow { animation: none; opacity: .5; }
+    }
+  </style>
+    <circle class="snow" cx="86.2" cy="42.7" r="3.14" fill="url(#snowGrad)" opacity="0.9" style="animation-duration:10.7s;animation-delay:-5.06s"/>
+    <circle class="snow" cx="10.7" cy="18.1" r="1.75" fill="url(#snowGrad)" opacity="0.72" style="animation-duration:14.55s;animation-delay:-13.42s"/>
+    <circle class="snow" cx="379.3" cy="7.3" r="2.47" fill="url(#snowGrad)" opacity="0.91" style="animation-duration:9.07s;animation-delay:-6.64s"/>
+    <circle class="snow" cx="446.2" cy="117.5" r="2.9" fill="url(#snowGrad)" opacity="0.7" style="animation-duration:14.84s;animation-delay:-11.88s"/>
+    <circle class="snow" cx="411.5" cy="42.1" r="1.25" fill="url(#snowGrad)" opacity="0.91" style="animation-duration:12.17s;animation-delay:-3.08s"/>
+    <circle class="snow" cx="987.8" cy="128.1" r="2.57" fill="url(#snowGrad)" opacity="0.93" style="animation-duration:16.05s;animation-delay:-2.58s"/>
+    <circle class="snow" cx="439.7" cy="-14.2" r="1.63" fill="url(#snowGrad)" opacity="0.8" style="animation-duration:10.93s;animation-delay:-1.57s"/>
+    <circle class="snow" cx="344.9" cy="132.3" r="1.28" fill="url(#snowGrad)" opacity="0.77" style="animation-duration:11.75s;animation-delay:-3.08s"/>
+    <circle class="snow" cx="10.4" cy="52.0" r="1.7" fill="url(#snowGrad)" opacity="0.79" style="animation-duration:7.85s;animation-delay:-6.26s"/>
+    <circle class="snow" cx="604.3" cy="-1.5" r="2.37" fill="url(#snowGrad)" opacity="0.69" style="animation-duration:8.24s;animation-delay:-3.98s"/>
+    <circle class="snow" cx="295.2" cy="50.9" r="1.71" fill="url(#snowGrad)" opacity="0.71" style="animation-duration:9.59s;animation-delay:-5.96s"/>
+    <circle class="snow" cx="981.0" cy="51.5" r="2.8" fill="url(#snowGrad)" opacity="0.76" style="animation-duration:13.46s;animation-delay:-3.29s"/>
+    <circle class="snow" cx="838.6" cy="8.0" r="1.92" fill="url(#snowGrad)" opacity="0.92" style="animation-duration:16.46s;animation-delay:-14.99s"/>
+    <circle class="snow" cx="1.8" cy="46.3" r="2.1" fill="url(#snowGrad)" opacity="0.74" style="animation-duration:9.17s;animation-delay:-0.41s"/>
+    <circle class="snow" cx="677.1" cy="45.7" r="2.63" fill="url(#snowGrad)" opacity="0.61" style="animation-duration:15.22s;animation-delay:-3.36s"/>
+    <circle class="snow" cx="303.6" cy="141.8" r="1.45" fill="url(#snowGrad)" opacity="0.93" style="animation-duration:15.13s;animation-delay:-8.28s"/>
+    <circle class="snow" cx="847.2" cy="34.6" r="2.99" fill="url(#snowGrad)" opacity="0.91" style="animation-duration:14.75s;animation-delay:-7.16s"/>
+    <circle class="snow" cx="339.3" cy="49.8" r="1.22" fill="url(#snowGrad)" opacity="0.72" style="animation-duration:16.8s;animation-delay:-3.8s"/>
+    <circle class="snow" cx="53.2" cy="106.4" r="1.44" fill="url(#snowGrad)" opacity="0.71" style="animation-duration:10.02s;animation-delay:-8.23s"/>
+    <circle class="snow" cx="1182.8" cy="-21.0" r="1.21" fill="url(#snowGrad)" opacity="0.67" style="animation-duration:8.82s;animation-delay:-2.64s"/>
+    <circle class="snow" cx="634.2" cy="133.1" r="2.8" fill="url(#snowGrad)" opacity="0.62" style="animation-duration:16.35s;animation-delay:-1.64s"/>
+    <circle class="snow" cx="406.2" cy="-22.4" r="1.89" fill="url(#snowGrad)" opacity="0.62" style="animation-duration:12.21s;animation-delay:-8.4s"/>
+    <circle class="snow" cx="583.7" cy="119.8" r="2.4" fill="url(#snowGrad)" opacity="0.8" style="animation-duration:11.22s;animation-delay:-1.69s"/>
+    <circle class="snow" cx="889.9" cy="-15.9" r="2.95" fill="url(#snowGrad)" opacity="0.57" style="animation-duration:16.64s;animation-delay:-12.97s"/>
+    <circle class="snow" cx="933.5" cy="124.4" r="2.91" fill="url(#snowGrad)" opacity="0.68" style="animation-duration:13.53s;animation-delay:-4.47s"/>
+    <circle class="snow" cx="1079.9" cy="21.4" r="2.26" fill="url(#snowGrad)" opacity="0.89" style="animation-duration:9.43s;animation-delay:-4.72s"/>
+    <circle class="snow" cx="347.9" cy="103.1" r="3.39" fill="url(#snowGrad)" opacity="0.77" style="animation-duration:12.29s;animation-delay:-11.2s"/>
+    <circle class="snow" cx="700.4" cy="84.2" r="2.28" fill="url(#snowGrad)" opacity="0.66" style="animation-duration:11.29s;animation-delay:-3.79s"/>
+    <circle class="snow" cx="941.5" cy="125.0" r="2.71" fill="url(#snowGrad)" opacity="0.77" style="animation-duration:12.41s;animation-delay:-7.78s"/>
+    <circle class="snow" cx="1162.0" cy="132.2" r="3.38" fill="url(#snowGrad)" opacity="0.89" style="animation-duration:12.22s;animation-delay:-6.17s"/>
+    <circle class="snow" cx="471.5" cy="101.4" r="3.25" fill="url(#snowGrad)" opacity="0.61" style="animation-duration:13.25s;animation-delay:-6.06s"/>
+    <circle class="snow" cx="110.6" cy="-21.6" r="1.75" fill="url(#snowGrad)" opacity="0.89" style="animation-duration:12.44s;animation-delay:-2.73s"/>
+    <circle class="snow" cx="487.6" cy="28.4" r="3.23" fill="url(#snowGrad)" opacity="0.94" style="animation-duration:9.16s;animation-delay:-7.9s"/>
+    <circle class="snow" cx="327.4" cy="101.3" r="3.31" fill="url(#snowGrad)" opacity="0.79" style="animation-duration:11.72s;animation-delay:-8.93s"/>
+    <circle class="snow" cx="719.8" cy="135.0" r="3.1" fill="url(#snowGrad)" opacity="0.72" style="animation-duration:11.73s;animation-delay:-10.92s"/>
+    <circle class="snow" cx="298.4" cy="21.1" r="2.08" fill="url(#snowGrad)" opacity="0.59" style="animation-duration:8.92s;animation-delay:-1.22s"/>
+    <circle class="snow" cx="13.3" cy="28.4" r="2.86" fill="url(#snowGrad)" opacity="0.67" style="animation-duration:15.65s;animation-delay:-11.65s"/>
+    <circle class="snow" cx="205.9" cy="66.8" r="2.03" fill="url(#snowGrad)" opacity="0.71" style="animation-duration:14.55s;animation-delay:-10.66s"/>
+    <circle class="snow" cx="834.6" cy="8.5" r="3.04" fill="url(#snowGrad)" opacity="0.62" style="animation-duration:8.39s;animation-delay:-0.58s"/>
+    <circle class="snow" cx="426.1" cy="-2.3" r="2.68" fill="url(#snowGrad)" opacity="0.57" style="animation-duration:13.1s;animation-delay:-5.22s"/>
+    <circle class="snow" cx="398.2" cy="40.6" r="3.36" fill="url(#snowGrad)" opacity="0.95" style="animation-duration:7.04s;animation-delay:-5.56s"/>
+    <circle class="snow" cx="1036.9" cy="111.1" r="2.08" fill="url(#snowGrad)" opacity="0.56" style="animation-duration:9.02s;animation-delay:-8.9s"/>
+    <circle class="snow" cx="512.9" cy="-8.7" r="2.66" fill="url(#snowGrad)" opacity="0.6" style="animation-duration:15.27s;animation-delay:-9.48s"/>
+    <circle class="snow" cx="331.6" cy="40.0" r="2.13" fill="url(#snowGrad)" opacity="0.9" style="animation-duration:16.01s;animation-delay:-6.72s"/>
+    <circle class="snow" cx="511.8" cy="128.3" r="3.4" fill="url(#snowGrad)" opacity="0.74" style="animation-duration:7.01s;animation-delay:-3.47s"/>
+    <circle class="snow" cx="629.0" cy="51.9" r="3.12" fill="url(#snowGrad)" opacity="0.67" style="animation-duration:11.76s;animation-delay:-2.52s"/>
+    <circle class="snow" cx="1199.9" cy="22.0" r="2.65" fill="url(#snowGrad)" opacity="0.74" style="animation-duration:9.57s;animation-delay:-8.36s"/>
+    <circle class="snow" cx="24.9" cy="120.3" r="1.66" fill="url(#snowGrad)" opacity="0.82" style="animation-duration:16.84s;animation-delay:-1.95s"/>
+    <circle class="snow" cx="164.2" cy="96.1" r="1.49" fill="url(#snowGrad)" opacity="0.91" style="animation-duration:12.79s;animation-delay:-2.24s"/>
+    <circle class="snow" cx="1001.9" cy="-16.3" r="3.14" fill="url(#snowGrad)" opacity="0.89" style="animation-duration:14.35s;animation-delay:-7.75s"/>
+    <circle class="snow" cx="498.0" cy="79.5" r="1.27" fill="url(#snowGrad)" opacity="0.88" style="animation-duration:16.77s;animation-delay:-1.19s"/>
+    <circle class="snow" cx="113.5" cy="-18.6" r="2.38" fill="url(#snowGrad)" opacity="0.95" style="animation-duration:7.34s;animation-delay:-7.23s"/>
+    <circle class="snow" cx="1093.0" cy="-2.4" r="1.71" fill="url(#snowGrad)" opacity="0.87" style="animation-duration:8.15s;animation-delay:-6.18s"/>
+    <circle class="snow" cx="88.4" cy="79.3" r="1.96" fill="url(#snowGrad)" opacity="0.86" style="animation-duration:8.3s;animation-delay:-4.66s"/>
+    <circle class="snow" cx="587.2" cy="114.4" r="2.61" fill="url(#snowGrad)" opacity="0.56" style="animation-duration:12.83s;animation-delay:-9.49s"/>
+    <circle class="snow" cx="246.3" cy="17.5" r="2.04" fill="url(#snowGrad)" opacity="0.76" style="animation-duration:15.58s;animation-delay:-14.47s"/>
+    <circle class="snow" cx="124.4" cy="73.3" r="2.55" fill="url(#snowGrad)" opacity="0.88" style="animation-duration:9.44s;animation-delay:-8.89s"/>
+    <circle class="snow" cx="658.8" cy="91.8" r="1.58" fill="url(#snowGrad)" opacity="0.85" style="animation-duration:13.96s;animation-delay:-4.71s"/>
+  <path d="M0,150 L0,134 Q70,120 140,130 T290,127 T440,132 T590,126 T740,131 T890,126 T1040,130 T1200,125 L1200,150 Z" fill="url(#driftGrad)"/>
+</svg>
