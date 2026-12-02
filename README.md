@@ -1,8 +1,5 @@
 <div align="center">
-  <img src="./assets/garland.svg" width="100%" alt="New Year garland lights">
-</div>
-
-<div align="center">
+  <img src="./assets/winter-banner.gif" width="100%" alt="Winter night scene with garland lights, falling snow, pine forest and a cabin">
 </div>
 
 <h1 align="center">🐉 champion3k / experienced coder ❄️</h1>
@@ -17,7 +14,7 @@
   🌿 <b>Fueled by curiosity and questions</b><br>
   🎨 <b>Debugger by day, artist by night</b><br>
   🧱 <b>Building what I once searched for</b><br>
-  ❄️ <b>New Year mood: enabled</b>
+  ❄️ <b>Winter mode: enabled</b>
 </p>
 
 <div align="center">
@@ -39,20 +36,21 @@
 </div>
 
 <div align="center">
-  <img src="./assets/garland.svg" width="100%" alt="New Year garland divider">
+  <img src="./assets/garland.gif" width="100%" alt="Blinking winter garland lights">
 </div>
 
 <div align="center">
-  <img src="https://github.com/champion3k/champion3k/blob/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution snake">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/champion3k/champion3k/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/champion3k/champion3k/output/github-contribution-grid-snake.svg">
+    <img src="https://raw.githubusercontent.com/champion3k/champion3k/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake">
+  </picture>
 </div>
 
 <div align="center">
-  <img src="./assets/snow.svg" width="100%" alt="Falling snow">
+  <img src="./assets/snow.gif" width="100%" alt="Falling snow over a winter forest">
 </div>
-
 
 <p align="center">
-  <sub>Пусть сборки будут зелёными, а баги — только снежинками.</sub>
+  <sub>Snow outside, green builds inside.</sub>
 </p>
-
-<p align="center">❄️ 🎁 ⛄ 🎁 ❄️</p>
