@@ -3,7 +3,6 @@
 </div>
 
 <div align="center">
-  <img src="./assets/newyear-banner.svg" width="100%" alt="Happy New Year — snowy night, garland lights and a crescent moon">
 </div>
 
 <h1 align="center">🐉 champion3k / experienced coder ❄️</h1>
