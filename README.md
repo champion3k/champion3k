@@ -50,7 +50,6 @@
   <img src="./assets/snow.svg" width="100%" alt="Falling snow">
 </div>
 
-<h3 align="center">🎄 Happy New Year! · С Новым годом! 🎄</h3>
 
 <p align="center">
   <sub>Пусть сборки будут зелёными, а баги — только снежинками.</sub>
